@@ -1,0 +1,23 @@
+{
+	"schemaVersion": 1,
+	"id": "invisiblekiller",
+	"version": "${version}",
+	"name": "Invisible Killer",
+	"description": "Kills made while invisible show no death message, and the victim only sees that they died. Server only, players need no mod.",
+	"authors": ["Kinggregv2"],
+	"contact": {
+		"sources": "https://github.com/MCOperatingSystem/invisible-killer"
+	},
+	"license": "GPL-3.0-or-later",
+	"environment": "server",
+	"entrypoints": {
+		"main": ["net.kinggregv.invisiblekiller.InvisibleKiller"]
+	},
+	"mixins": ["invisiblekiller.mixins.json"],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "${minecraft}",
+		"java": ">=${java}",
+		"fabric-api": "*"
+	}
+}
