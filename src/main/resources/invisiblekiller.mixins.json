@@ -1,0 +1,9 @@
+{
+	"required": true,
+	"package": "net.kinggregv.invisiblekiller.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"mixins": ["CombatTrackerMixin", "ServerPlayerMixin"],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}
